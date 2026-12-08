@@ -1,0 +1,16 @@
+emp_id,full_name,department,termination_date,status
+EMP001,Employee 001,Finance,2026-06-11,Terminated
+EMP002,Employee 002,Finance,2026-06-21,Terminated
+EMP003,Employee 003,GL,2026-07-01,Terminated
+EMP004,Employee 004,AP,2026-07-11,Terminated
+EMP005,Employee 005,AP,2026-07-21,Terminated
+EMP006,Employee 006,AP,2026-07-31,Terminated
+EMP007,Employee 007,Finance,2026-08-10,Terminated
+EMP008,Employee 008,Operations,2026-08-20,Terminated
+EMP009,Employee 009,Finance,2026-08-30,Terminated
+EMP010,Employee 010,Operations,2026-09-09,Terminated
+EMP011,Employee 011,IT,2026-09-19,Terminated
+EMP012,Employee 012,Finance,2026-09-29,Terminated
+EMP013,Employee 013,Finance,2026-10-09,Terminated
+EMP014,Employee 014,Finance,2026-10-19,Terminated
+EMP015,Employee 015,AP,2026-10-29,Terminated
